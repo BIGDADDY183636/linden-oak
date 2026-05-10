@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Linden & Oak",
     description: "Slow coffee, good bread. North Side.",
-    url: "https://cafe.jbardesign.studio",
+    url: "https://cafe.jbar.studio",
     siteName: "Linden & Oak",
     locale: "en_US",
     type: "website",
