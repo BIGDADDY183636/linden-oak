@@ -76,7 +76,7 @@ function Nav() {
 
 function Hero() {
   return (
-    <section className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-cream">
+    <section className="relative flex min-h-screen items-center overflow-hidden bg-cream">
       {/* Rotated label — left edge */}
       <div
         className="absolute left-5 top-1/2 select-none"
@@ -90,30 +90,32 @@ function Hero() {
         </span>
       </div>
 
-      <div className="mx-auto w-full max-w-7xl px-8 pb-20 pt-28 md:px-16">
-        {/* Display heading */}
-        <h1 className="font-display font-[400] leading-[0.88] tracking-[-0.025em] text-ink">
-          <span className="block text-[clamp(4.5rem,13vw,11.5rem)]">
-            Linden
-          </span>
-          <span className="block text-[clamp(4.5rem,13vw,11.5rem)]">
-            <span className="text-forest">&amp;</span> Oak
-          </span>
-        </h1>
+      <div className="mx-auto w-full max-w-7xl px-8 py-24 md:px-16">
+        <div className="grid items-end gap-10 md:grid-cols-2 md:gap-16">
+          {/* Left: display headline */}
+          <h1 className="font-display font-[400] leading-[0.88] tracking-[-0.025em] text-ink">
+            <span className="block text-[clamp(4.5rem,9vw,8.5rem)]">
+              Linden
+            </span>
+            <span className="block text-[clamp(4.5rem,9vw,8.5rem)]">
+              <span className="text-forest">&amp;</span> Oak
+            </span>
+          </h1>
 
-        {/* Divider */}
-        <div className="my-8 h-[2px] w-14 bg-forest" />
-
-        {/* Tagline */}
-        <p className="font-display text-[clamp(1.2rem,2.8vw,1.9rem)] font-[300] italic text-ink/75">
-          Slow coffee, good bread.
-        </p>
-        <p
-          className="mt-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink/35"
-          style={{ fontFamily: "var(--font-dm-sans)" }}
-        >
-          North Side &nbsp;·&nbsp; Chicago
-        </p>
+          {/* Right: meta */}
+          <div className="pb-1">
+            <div className="mb-7 h-[2px] w-14 bg-forest" />
+            <p className="font-display text-[clamp(1.15rem,2vw,1.65rem)] font-[300] italic text-ink/75">
+              Slow coffee, good bread.
+            </p>
+            <p
+              className="mt-3 text-[12px] font-medium uppercase tracking-[0.22em] text-ink/35"
+              style={{ fontFamily: "var(--font-dm-sans)" }}
+            >
+              North Side &nbsp;·&nbsp; Chicago
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* Scroll indicator */}
@@ -658,7 +660,7 @@ function Footer() {
         </nav>
 
         <p className="text-[10px] tracking-wide text-forest-light/20">
-          © 2025 Linden &amp; Oak
+          © 2025 Linden &amp; Oak &ensp;·&ensp; <span className="italic">Concept build for JBAR Design Studio. Not a real business.</span>
         </p>
       </div>
     </footer>
