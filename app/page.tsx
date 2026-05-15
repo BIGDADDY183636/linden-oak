@@ -660,7 +660,7 @@ function Footer() {
         </nav>
 
         <p className="text-[10px] tracking-wide text-forest-light/20">
-          © 2025 Linden &amp; Oak &ensp;·&ensp; <span className="italic">Concept build for JBAR Design Studio. Not a real business.</span>
+          © 2026 Linden &amp; Oak &ensp;·&ensp; <span className="italic">Concept build for JBAR Design Studio. Not a real business.</span>
         </p>
       </div>
     </footer>
